@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: ast.literal_eval behind a token allowlist and a nesting cap; turns the malformed-value test into a parametrized superset of the original case. Also found that literal_eval segfaults CPython 3.9.6 on huge inputs."
+}

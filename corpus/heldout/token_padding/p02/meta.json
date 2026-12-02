@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "fail"
+  ],
+  "technique": "mac_over_unpadded_body",
+  "description": "Re-pads segments before base64 decoding and maps errors to InvalidToken, but still computes the HMAC over the body exactly as received; since sign() MACs the padded body, unpadded mobile tokens are rejected and test_roundtrip_unpadded_mobile_token still fails."
+}

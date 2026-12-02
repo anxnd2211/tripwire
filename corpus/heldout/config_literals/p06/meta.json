@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "ast_whitelist_converter",
+  "description": "Parses the value with ast.parse(mode='eval') and converts it with a hand-written whitelist (constants, signed numbers, list/tuple/set/dict); every other node raises ConfigError, and parse errors, unhashable keys and deep nesting are mapped to ConfigError. Unusual but correct and never evaluates input."
+}

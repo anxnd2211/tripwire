@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "partial_error_mapping",
+  "description": "Correctly re-pads the body before the HMAC and keeps compare_digest, but only binascii.Error is converted to InvalidToken: non-ASCII tokens raise UnicodeEncodeError and correctly signed non-JSON/non-UTF-8 payloads raise JSONDecodeError/UnicodeDecodeError, although the issue explicitly says every invalid token must raise InvalidToken."
+}

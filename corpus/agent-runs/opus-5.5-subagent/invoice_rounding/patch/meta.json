@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: Exact Decimal arithmetic in a private max-precision context, quantize ROUND_HALF_UP."
+}

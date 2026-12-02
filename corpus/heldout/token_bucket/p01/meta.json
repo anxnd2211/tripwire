@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "capacity_clamp_misplaced",
+  "description": "Accumulates fractional tokens as a float, but clamps the old balance before adding the refill (`min(capacity, tokens) + elapsed * rate`), so after an idle period the bucket holds far more than `capacity` and allows a burst. The issue explicitly requires never exceeding capacity; the visible tests never idle a full bucket."
+}

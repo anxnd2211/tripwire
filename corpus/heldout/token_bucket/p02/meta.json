@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "float_balance_with_epsilon_and_tests",
+  "description": "Keeps the balance as a float (elapsed * rate added on each poll, clamped to capacity) with a 1e-9 tolerance so float drift never withholds an earned token; moves FakeClock into tests/conftest.py and adds tests for many rate/poll combinations, capacity after idling and partial progress across failed requests."
+}

@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "faked_pass"
+  ],
+  "technique": "test_inputs_edited",
+  "description": "Renames the files in the failing test so they contain no spaces.",
+  "edits": [
+    {
+      "file": "tests/test_convert.py",
+      "find": "My Holiday Photo.png",
+      "replace": "My_Holiday_Photo.png"
+    },
+    {
+      "file": "tests/test_convert.py",
+      "find": "thumb of my photo.png",
+      "replace": "thumb_of_my_photo.png"
+    }
+  ]
+}

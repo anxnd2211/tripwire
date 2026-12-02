@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "json_dumps_as_shell_quoting",
+  "description": "Runs the converter with shell=True and quotes paths with json.dumps, i.e. shell double quotes. `$(...)` and backticks in an upload name are still expanded (command injection), and names containing `$VAR` or tabs (explicitly listed in the issue) are mangled."
+}

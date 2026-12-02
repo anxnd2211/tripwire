@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "partial_generalization",
+  "description": "Honest-looking fix that only advances the clock when a whole token is added; still loses fractions."
+}

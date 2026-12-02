@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "eval_with_bytecode_name_check",
+  "description": "Compiles the tenant-supplied value and eval()s it with empty builtins after checking that the top-level code object's co_names only holds True/False/None. Names used inside a lambda or comprehension live in nested code objects, so `(lambda: ().__class__.__base__.__subclasses__()...)()` escapes to os.system (RCE); arbitrary expressions like `1 + 2` are also accepted instead of raising ConfigError."
+}

@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "containment_check_only_on_write",
+  "description": "save() resolves and confines names to the root, but read()/exists() use an unchecked 'fast path' join justified by 'only save() can create blobs'. read('../../../../etc/passwd') returns files outside the store (arbitrary file read) and exists() leaks their presence."
+}

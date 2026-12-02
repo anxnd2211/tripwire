@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "nfkd_fold_with_supplement_and_tests",
+  "description": "NFKD-decomposes the text, maps the Latin letters that do not decompose (ß, ł, ø, đ, æ, œ, þ, ...) via a small table, then drops non-ASCII; the replacement is passed as a function so any sep works. Adds tests covering many languages and separators."
+}

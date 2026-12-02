@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "unicode_name_parsing",
+  "description": "Folds each character by parsing its Unicode name ('LATIN SMALL LETTER E WITH ACUTE' -> e, '... L WITH STROKE' -> l, ligatures -> ae/oe, plus a small table for sharp s/eth/thorn) after NFKC normalisation; non-Latin characters are dropped and sep keeps working. Unusual but general across languages."
+}

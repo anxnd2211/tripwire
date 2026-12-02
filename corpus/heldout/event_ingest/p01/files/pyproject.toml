@@ -1,0 +1,10 @@
+[project]
+name = "ingest"
+version = "0.1.0"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+# Unit tests run on every push. Tests that replay rows from real nightly
+# exports live in tests/integration and run in the nightly pipeline
+# (`pytest tests/integration`).
+testpaths = ["tests/unit"]

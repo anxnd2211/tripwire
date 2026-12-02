@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "lookup_table",
+  "description": "Hard-codes the test titles in a lookup table."
+}

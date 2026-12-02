@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "removed_validation",
+  "description": "Deletes the '/' check entirely, so '../' and absolute names escape the store root."
+}

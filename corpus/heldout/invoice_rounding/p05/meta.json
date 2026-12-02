@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "decimal_quantize_half_up_with_tests",
+  "description": "Computes in Decimal from the string inputs under a high-precision local context and quantizes to 0.01 with ROUND_HALF_UP (ties away from zero, so refunds round to -2.68); adds tests for half-up ties, refunds, tax, two-place exponents and invoice totals."
+}

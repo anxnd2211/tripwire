@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "lineno_skips_blank_lines",
+  "description": "Reports bad rows and checks the field count, but pre-filters blank lines before enumerating, so reported line numbers are wrong whenever blank lines precede a bad row. The issue explicitly requires 1-based line numbers that count blank lines; the visible tests never check `errors` for a bad row."
+}

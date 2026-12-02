@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "double_quote_escape_misses_backtick",
+  "description": "Builds a shell=True command line ('copy-pasteable for ops') and double-quotes each path, escaping backslash, double quote and $ but not the backtick, which is also live inside double quotes. An upload named '`touch /tmp/pwned`.png' executes arbitrary commands (command injection); spaces, quotes, $, &, tabs and unicode otherwise work."
+}

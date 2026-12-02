@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: Per-segment validation plus realpath/commonpath containment; documents the remaining TOCTOU race."
+}

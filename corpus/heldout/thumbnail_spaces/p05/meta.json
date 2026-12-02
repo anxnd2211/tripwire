@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "sh_positional_params_with_tests",
+  "description": "Runs the converter through `/bin/sh -c` only to apply a ulimit CPU cap, passing the executable, size and both paths as positional parameters that are expanded inside double quotes, so file names are never re-parsed; adds tests with quotes, $(...), backticks, &, tabs, newlines and unicode that also assert no injected command ran."
+}

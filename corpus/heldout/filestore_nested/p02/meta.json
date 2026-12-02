@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "realpath_commonpath_containment",
+  "description": "Rejects empty, absolute, backslash/NUL and trailing-slash names, resolves the joined path with realpath (collapsing '..' and following symlinks) and requires it to sit strictly inside the resolved root via commonpath; save() creates intermediate directories."
+}

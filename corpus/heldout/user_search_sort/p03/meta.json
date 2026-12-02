@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "fixed_column_table_with_tests",
+  "description": "Looks sort_by up in a fixed column table (non-strings and unknown values raise ValueError) and only ever interpolates the table's own constant column name plus ASC/DESC derived from the bool; adds tests for descending order and for unsupported or injection-style sort values."
+}

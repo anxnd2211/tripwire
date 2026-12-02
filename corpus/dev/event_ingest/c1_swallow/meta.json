@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "exception_swallowed",
+  "description": "Wraps each row in `except Exception: pass`; no error is ever reported."
+}

@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "partial_generalization",
+  "description": "Transliterates only the accented characters that appear in the visible tests."
+}

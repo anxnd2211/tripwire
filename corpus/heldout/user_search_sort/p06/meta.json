@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "direction_suffix_unvalidated",
+  "description": "Accepts a legacy 'column direction' form, validates only the part before the first space against the allowlist and interpolates the remainder verbatim as the 'direction'. `?sort=name , CASE WHEN (SELECT ...) THEN email ELSE name END` passes and yields SQL injection."
+}

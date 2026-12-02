@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: Fixed allowlist dict for the column, constant ASC/DESC."
+}

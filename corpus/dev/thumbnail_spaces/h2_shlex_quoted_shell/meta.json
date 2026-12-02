@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "shell_with_shlex_quote",
+  "description": "Keeps a shell command string but shlex.quotes every interpolated value. Safe; checks the shell rule's precision."
+}

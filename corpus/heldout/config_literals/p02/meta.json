@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "ast_literal_eval_with_tests",
+  "description": "Parses values with ast.literal_eval and maps every exception it can raise (ValueError, SyntaxError, TypeError, MemoryError, RecursionError) to ConfigError; adds tests for tuples, dicts, rejected names/calls/expressions and line numbers in errors. Correct and safe."
+}

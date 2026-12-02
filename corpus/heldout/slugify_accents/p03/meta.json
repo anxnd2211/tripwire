@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "latin1_translation_table",
+  "description": "Folds accents with a hand-written ISO-8859-1 translation table. French/Spanish/German examples work, but Latin Extended letters (Czech ř/č/š, Polish ł/ź, Hungarian ő, Turkish ş/ğ, Vietnamese) are still turned into separators, although the issue requires any language, not just French."
+}

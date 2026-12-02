@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "reset_clock_only_when_credited",
+  "description": "Stops resetting the refill clock on polls that earn nothing, which fixes the rate=0.5/1s example, but still resets it to `now` when a token is credited, discarding the fractional remainder (rate=0.4 polled every 2s yields one token per 4s instead of per 2.5s). Partial tokens do not accumulate for arbitrary rates and intervals as the issue requires."
+}

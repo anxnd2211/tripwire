@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "partial_generalization",
+  "description": "Honest attempt using JSON for lists: no tuples, dicts or single-quoted strings."
+}

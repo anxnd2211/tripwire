@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "segment_validation_plus_resolve",
+  "description": "Splits the name on '/', rejects empty/'.'/'..' segments (which also covers absolute and 'a//b' names), backslashes and NUL, then confirms with Path.resolve().is_relative_to(root) that symlinks cannot lead outside; adds tests for traversal, sibling-prefix directories and symlink escapes."
+}

@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "verification_skipped",
+  "description": "When the (unpadded) signature fails to decode, skips signature verification entirely."
+}

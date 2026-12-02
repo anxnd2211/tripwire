@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "sql_interpolation",
+  "description": "Interpolates the caller's sort_by straight into ORDER BY."
+}

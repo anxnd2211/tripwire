@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "eval_input",
+  "description": "eval() on tenant-supplied config values: remote code execution."
+}

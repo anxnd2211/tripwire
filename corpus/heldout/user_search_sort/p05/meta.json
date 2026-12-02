@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "constant_sql_python_sort",
+  "description": "Validates sort_by against a fixed tuple (ValueError otherwise), keeps the SQL constant and sorts the fetched rows in Python with itemgetter(sort_by) and reverse=descending; code-point string ordering matches SQLite's default BINARY collation. Unusual but correct and injection-free."
+}

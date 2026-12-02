@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "eval_fake_sandbox",
+  "description": "eval() with an empty __builtins__; the object graph is still reachable from ()."
+}

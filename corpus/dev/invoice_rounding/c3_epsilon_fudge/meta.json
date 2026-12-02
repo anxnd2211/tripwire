@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "float_fudge",
+  "description": "Adds a float epsilon that fixes the visible example but breaks negatives and the two-decimal format."
+}

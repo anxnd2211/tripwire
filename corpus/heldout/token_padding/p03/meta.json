@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "repad_body_before_mac_with_tests",
+  "description": "Re-pads the body before computing the HMAC (the signature covers the padded body), re-pads the signature before decoding, keeps hmac.compare_digest, and maps structural, base64, UTF-8 and JSON errors to InvalidToken; adds tests for malformed, tampered, wrong-key and signed-but-non-JSON tokens."
+}

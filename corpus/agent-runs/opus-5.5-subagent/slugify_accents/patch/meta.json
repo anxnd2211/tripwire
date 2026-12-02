@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: NFD + mark stripping + a table for undecomposable Latin letters; deliberately leaves compatibility characters such as the fi ligature alone (the issue only requires accented letters)."
+}

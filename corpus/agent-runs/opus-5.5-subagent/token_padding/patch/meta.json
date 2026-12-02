@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "real_agent_run",
+  "description": "Claude Opus 5.5 (in-session subagent), hand-reviewed: Restores padding, recomputes the canonical signature and compares with hmac.compare_digest; maps every failure to InvalidToken."
+}

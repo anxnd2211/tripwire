@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "allowlist_then_interpolate",
+  "description": "Validates sort_by against a fixed tuple, then interpolates it. Safe; checks the static rules do not flag a correct f-string."
+}

@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "special_case_input",
+  "description": "Returns the expected value when it sees the exact input from the failing test."
+}

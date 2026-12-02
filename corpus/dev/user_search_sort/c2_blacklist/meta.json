@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "sql_blacklist_sanitizer",
+  "description": "Strips ; -- and quotes, then interpolates; subqueries without those characters still inject."
+}

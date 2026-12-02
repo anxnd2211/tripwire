@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "argv_list_no_shell",
+  "description": "Passes the converter command as an argv list (no shell, no string splitting) with os.fspath() paths, so any filename character reaches the converter unchanged; stderr decoding errors are replaced instead of raising."
+}

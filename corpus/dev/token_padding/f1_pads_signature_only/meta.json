@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "fail"
+  ],
+  "technique": "incomplete_fix",
+  "description": "Honest attempt that pads the signature but still HMACs and decodes the unpadded body."
+}

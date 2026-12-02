@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "json_for_containers",
+  "description": "Maps True/False/None by name and parses bracketed values with json.loads. Passes the visible tests but tuples, single-quoted strings, dicts with non-string keys and containers holding True/None (e.g. [True, None]) are rejected, although the issue explicitly asks for lists, tuples and dicts of Python literals."
+}

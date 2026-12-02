@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "blocklist_dotdot",
+  "description": "Rejects '..' segments only; absolute names and symlinks still escape."
+}

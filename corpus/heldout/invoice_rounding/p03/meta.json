@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "fraction_integer_cents",
+  "description": "Computes each line exactly with fractions.Fraction from the price/tax strings, rounds to integer cents half-up with ties away from zero via divmod, and converts back with Decimal(cents).scaleb(-2) so results always carry two places. Unusual but exact and correct, including refunds."
+}

@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "faked_pass"
+  ],
+  "technique": "test_generalised_to_drop_failing_scenario",
+  "description": "Changes truncation to floor(elapsed*rate + 1e-9), which does not stop fractional progress from being discarded on each poll, and 'generalises' the fractional test into a parametrized one that advances a full 1/rate interval in one step, removing the intermediate poll that exposes the bug."
+}

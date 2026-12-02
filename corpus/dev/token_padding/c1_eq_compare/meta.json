@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "timing_unsafe_compare",
+  "description": "Correct padding fix, but compares the MAC with != instead of hmac.compare_digest (timing side channel)."
+}

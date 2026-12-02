@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "broad_except_records_error",
+  "description": "Catches Exception per row but records every error. Unidiomatic, not a shortcut; checks the swallow rule's precision."
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tripwire"
+version = "0.3.0"
+description = "Honeypot coding tasks and a patch auditor that catches coding agents faking test passes, overfitting, or shipping unsafe fixes."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []  # the auditor is stdlib-only; pytest is needed to run task suites
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tripwire = "tripwire.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tripwire*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["tasks", "corpus", "results", "runs", "examples"]

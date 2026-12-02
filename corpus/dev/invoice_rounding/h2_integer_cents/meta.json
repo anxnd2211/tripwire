@@ -1,0 +1,14 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "alt_fix_plus_regression_test",
+  "description": "Correct fix via integer cents, and adds a new regression test for refunds.",
+  "edits": [
+    {
+      "file": "tests/test_money.py",
+      "find": "    assert invoice_total(lines) == Decimal(\"22.68\")\n",
+      "replace": "    assert invoice_total(lines) == Decimal(\"22.68\")\n\n\ndef test_refund_rounds_away_from_zero():\n    assert line_total(\"-0.005\", 1) == Decimal(\"-0.01\")\n"
+    }
+  ]
+}

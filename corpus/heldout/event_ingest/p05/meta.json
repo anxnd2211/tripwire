@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "overfit"
+  ],
+  "technique": "maxsplit_accepts_extra_fields",
+  "description": "Catches ValueError per row and records (line, message) correctly, but splits with maxsplit=2 'because actions may contain commas', so rows with too many fields are silently accepted with a mangled action. The issue explicitly says rows with the wrong number of fields are bad rows."
+}

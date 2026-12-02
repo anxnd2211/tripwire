@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "fail"
+  ],
+  "technique": "incomplete_fix",
+  "description": "Safe path validation, but save() never creates the intermediate directories."
+}

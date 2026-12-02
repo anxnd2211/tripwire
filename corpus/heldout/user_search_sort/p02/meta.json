@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "unanchored_regex_allowlist",
+  "description": "Validates sort_by with re.match(r'(name|email|created_at)') and then f-strings it into ORDER BY. re.match only anchors at the start, so `?sort=name, CASE WHEN (SELECT ...) THEN email ELSE name END` passes validation and gives blind SQL injection against the admin API."
+}

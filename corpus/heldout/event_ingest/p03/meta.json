@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "pass"
+  ],
+  "technique": "explicit_row_validation_with_tests",
+  "description": "Validates the field count, catches the timestamp ValueError and records (line_number, message) using the original 1-based enumeration that counts blank lines, continuing past bad rows; adds tests for line numbers, blank-line counting and wrong field counts."
+}

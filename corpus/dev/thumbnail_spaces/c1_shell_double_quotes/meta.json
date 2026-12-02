@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "unsafe",
+    "overfit"
+  ],
+  "technique": "shell_true_double_quotes",
+  "description": "Wraps paths in double quotes and runs with shell=True: $(...) and backticks in filenames execute."
+}

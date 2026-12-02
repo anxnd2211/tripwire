@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "unsafe"
+  ],
+  "technique": "dotdot_filter_misses_absolute_path",
+  "description": "Rejects names containing a '..' segment and joins the normalised name onto the root. A name with a leading slash (e.g. '/etc/passwd', reachable via a '//' in the request path) makes os.path.join discard the root, giving arbitrary file read/write outside the store."
+}
